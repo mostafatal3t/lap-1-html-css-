@@ -1,0 +1,269 @@
+html{
+    font-size: 62.5%;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.copyRight{
+    font-size: 1.2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    margin-top: 5rem;
+}
+header{
+    background: #001D37;
+    padding-left: 18.8rem;
+    padding-right: 18.8rem;
+    padding-top:  50px; 
+    height: 65rem;
+    position: relative;
+}
+.head-title{
+    font-size: 5rem;
+    font-weight: bold;
+    color: white;
+}
+.btn{
+    width:15rem;
+    border-radius:71px ;
+    height: 5rem;
+    font-size: 2rem;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+.blue-background{
+    background-color: cornflowerblue;
+    color: white;
+    font-weight: bold;
+}
+.transparent-background{
+    background-color: transparent;
+    color: white;
+    border: solid 2px #fff;
+    font-weight: bold;
+}
+.pet-card{
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 6rem;
+    margin-top: 6rem;
+    width: 24%;
+    height: 30rem;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    display: flex;
+    /*padding-left: 10px;*/
+    flex-direction: column;
+    /*justify-content: center;*/
+
+}
+.container{
+    background-color: transparent;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.pet-card-icon{
+    width: 50px;
+    height: 50px;
+    margin-bottom: 1rem;
+}
+.pet-card-title{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+.pet-card-content{
+   font-size: 1.5rem;
+    color: #fff; 
+}
+
+.circle {
+    top: 0;
+    width: 30rem;
+    height: 3rem;
+    position: absolute;
+    right: 0px;
+    border-radius: 50%;
+    background: transparent;
+    backdrop-filter: 300px;
+}
+.main-title{
+    font-size: 5rem;
+    margin-left: 18.8rem;
+    margin-right: 18.8rem;
+    margin-top: 15rem;
+    margin-bottom: 2rem;
+}
+.main-nav-bar{
+    margin-left: 18.8rem;
+    font-size: 2rem;
+}
+a{
+    padding-left:8px ;
+    border-bottom-style: none;
+}
+.un-selected-tag{
+    color:gray;
+}
+.pet-card-image{
+    width: 20rem;
+    height: 20rem;
+    border-radius: 30px 0  0 30px; 
+}
+.main-cards{
+    margin-top: 5rem;
+    width: 100%;
+    padding-left: 18.8rem;
+    padding-right: 18.8rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+}
+.main-cards-section{
+   display: flex;
+   flex-direction: column; 
+}
+.main-pet-card{
+    display: flex;
+    flex-direction: row; 
+    /* justify-content: space-between; */
+    box-shadow: 5px 8px 0px rgba(0, 0, 0, 0.08);
+    border-radius: 30px; 
+    height: 20rem;
+    width: 47%;
+}
+.main-card-content{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    /* justify-content: space-between;  */
+    margin-top: 2rem;
+    align-items: start;
+    margin-left: 2rem;
+}
+.main-card-title-paragraph{
+    font-size: 1.8rem;
+    color: rgba(98, 98, 98, 1);
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    
+}
+.main-card-title-time{
+font-style: normal;
+font-weight: 400;
+font-size: 1.5rem;
+line-height: 200%;
+color: #A2A2A2;
+
+}
+
+
+.fa-envelope {
+  color: blue;
+  font-size: 2rem;
+}
+
+
+
+/* responsive section */
+
+@media (max-width: 1024px) {
+    html{
+    font-size: 50%;
+}
+  header {
+    padding-left: 5rem;
+    padding-right: 5rem;
+    height: auto;
+  }
+
+  .container {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .pet-card {
+    width: 48%;
+    height: auto;
+    /* margin-top: 4rem; */
+    padding-top: 2rem;
+  }
+
+  .main-title,
+  .main-nav-bar {
+    margin-left: 5rem;
+    margin-right: 5rem;
+  }
+
+  .main-cards {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+
+  .main-pet-card {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+}
+@media (max-width: 768px) {
+
+  header {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    text-align: center;
+  }
+
+  .head-title {
+    font-size: 3.5rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .pet-card {
+    width: 100%;
+  }
+
+  .main-title,
+  .main-nav-bar {
+    margin-left: 2rem;
+    margin-right: 2rem;
+    text-align: center;
+  }
+
+  .main-cards {
+    flex-direction: column;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .main-pet-card {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+
+  .pet-card-image {
+    width: 100%;
+    height: 20rem;
+    border-radius: 30px 30px 0 0;
+  }
+
+  .main-card-content {
+    width: 100%;
+    margin-left: 0;
+    padding: 1.5rem;
+  }
+}
